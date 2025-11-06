@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FILIP - Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <!-- <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    header {
+      background-color: #333;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 4px;
+      height: calc(100vh - 80px);
+    }
+
+    .grid > div {
+      position: relative;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease, filter 0.3s ease;
+    }
+
+    .grid > div:hover {
+      transform: scale(1.02);
+      filter: brightness(0.9);
+      cursor: pointer;
+    }
+
+    .grid .about {
+      background-color: white;
+      padding: 2rem;
+      text-align: left;
+      color: black;
+      display: block;
+    }
+
+    .about h2 {
+      margin-bottom: 1rem;
+    }
+
+    .about p {
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+
+    .about ul {
+      list-style: disc;
+      padding-left: 1.5rem;
+    }
+
+    .grid .projects {
+      background-image: url('https://placehold.co/400');
+    }
+
+    .grid .blog {
+      background-image: url('https://placehold.co/400');
+    }
+
+    .grid .music {
+      background-image: url('https://placehold.co/400');
+    }
+
+    .label {
+      font-size: 1.8rem;
+      color: black;
+      background-color: rgba(255,255,255,0.6);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+    }
+
+    @media (max-width: 768px) {
+      .grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        height: auto;
+      }
+
+      .grid > div {
+        height: 250px;
+      }
+
+      .grid .about {
+        height: auto;
+      }
+    }
+  </style> -->
+  <link rel="stylesheet" href="newstyle.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">FILP</a>
+      <a href="projects.html">PROJECTS</a>
+      <a href="blog.html">BLOG</a>
+      <a href="music.html">MUSIC</a>
+    </nav>
+  </header>
+
+  <main class="grid">
+    <div class="projects">
+      <a href="projects.html" class="label">Projects</a>
+    </div>
+    <div class="about">
+      <h2>About Me:</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vitae eros eu velit gravida vehicula...</p>
+      <hr style="margin: 1rem 0;">
+      <ul>
+        <li><a href="https://placehold.co/" target="_blank">LinkedIn</a></li>
+        <li><a href="#">CV</a></li>
+        <li><a href="mailto:name@domain.com">name@domain.com</a></li>
+      </ul>
+    </div>
+    <div class="blog">
+      <a href="blog.html" class="label">Blog</a>
+    </div>
+    <div class="music">
+      <a href="music.html" class="label">Music</a>
+    </div>
+  </main>
+</body>
+</html>
